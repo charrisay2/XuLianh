@@ -1,0 +1,70 @@
+{
+ "figs": [
+  [
+   "Hình 2.1",
+   "Kiến trúc mạng CNN của hệ thống, đi từ ảnh đầu vào 100×100×3 đến 5 xác suất lớp"
+  ],
+  [
+   "Hình 3.1",
+   "Luồng xử lý tổng thể của sản phẩm từ nguồn ảnh đến giao diện hiển thị"
+  ],
+  [
+   "Hình 3.2",
+   "Phân bố số ảnh của từng lớp theo ba tập dữ liệu"
+  ],
+  [
+   "Hình 3.3",
+   "Đường cong huấn luyện: độ chính xác và mất mát trên tập huấn luyện và validation"
+  ],
+  [
+   "Hình 3.4",
+   "Ma trận nhầm lẫn của mô hình trên tập kiểm thử"
+  ],
+  [
+   "Hình 3.5",
+   "Minh họa kết quả dự đoán trên 15 ảnh kiểm thử (15/15 chính xác)"
+  ],
+  [
+   "Hình 3.6",
+   "Bên trong mô hình: các bộ lọc học được và bản đồ đặc trưng tương ứng trên ảnh quả chanh"
+  ],
+  [
+   "Hình 3.7",
+   "Giao diện ứng dụng sau khi nhận diện một ảnh quả chanh (độ tin cậy 100%)"
+  ]
+ ],
+ "tabs": [
+  [
+   "Bảng 2.1",
+   "So sánh số tham số giữa lớp kết nối đầy đủ và lớp tích chập cho cùng đầu ra 32 kênh"
+  ],
+  [
+   "Bảng 3.1",
+   "Các yêu cầu chức năng của hệ thống"
+  ],
+  [
+   "Bảng 3.2",
+   "Trạng thái dữ liệu và số tham số qua từng lớp của mô hình"
+  ],
+  [
+   "Bảng 3.3",
+   "Phân bố số ảnh theo lớp và theo tập dữ liệu"
+  ],
+  [
+   "Bảng 3.4",
+   "Cấu hình huấn luyện của mô hình"
+  ],
+  [
+   "Bảng 3.5",
+   "Kết quả đánh giá trên tập kiểm thử (442 ảnh)"
+  ],
+  [
+   "Bảng 3.6",
+   "Cấu trúc các tệp mã nguồn của dự án"
+  ],
+  [
+   "Bảng 3.7",
+   "Khối lượng tính toán của từng lớp cho một ảnh 100 × 100"
+  ]
+ ]
+}

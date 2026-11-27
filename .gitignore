@@ -1,0 +1,51 @@
+# ============================================================
+# .gitignore - Du an nhan dien trai cay bang CNN
+# ============================================================
+
+# ---------- Moi truong ao Python (rat nang, KHONG dua len GitHub) ----------
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+
+# ---------- Sinh ra khi chay Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---------- He dieu hanh ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Du lieu anh (33 MB, tai lai bang src/collect_data.py) ----------
+data/*
+!data/.gitkeep
+
+# ---------- Mo hinh da huan luyen (59 MB) ----------
+# Chi giu lai tep anh xa ten lop, bo qua tep trong so.
+models/*.keras
+models/*.h5
+!models/class_names.json
+
+# Muon dua ca mo hinh len GitHub thi bo dau # o hai dong duoi.
+# Khuyen nghi dung Git LFS: git lfs track "*.keras"
+# !models/fruit_cnn_model.keras
+
+# ---------- Log va tep tam ----------
+*.log
+logs/
+*.tmp
+*.bak
+~$*
